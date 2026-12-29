@@ -1,0 +1,79 @@
+@font-face { font-family: Kurale; src: url('../assets/fonts/kurale-latin-400-normal.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: Manjari; font-weight: 400; src: url('../assets/fonts/manjari-latin-400-normal.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: Manjari; font-weight: 700; src: url('../assets/fonts/manjari-latin-700-normal.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: Manjari; font-weight: 400; src: url('../assets/fonts/manjari-latin-ext-400-normal.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02AF, U+1E00-1EFF, U+20A0-20CF; }
+@font-face { font-family: Manjari; font-weight: 700; src: url('../assets/fonts/manjari-latin-ext-700-normal.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02AF, U+1E00-1EFF, U+20A0-20CF; }
+@font-face { font-family: Manjari; font-weight: 400; src: url('../assets/fonts/manjari-malayalam-400-normal.woff2') format('woff2'); font-display: swap; unicode-range: U+0D00-0D7F, U+200C-200D, U+25CC; }
+@font-face { font-family: Manjari; font-weight: 700; src: url('../assets/fonts/manjari-malayalam-700-normal.woff2') format('woff2'); font-display: swap; unicode-range: U+0D00-0D7F, U+200C-200D, U+25CC; }
+
+:root {
+  --maroon: #6b1420;
+  --maroon-deep: #430b12;
+  --brown: #2c1710;
+  --brown-soft: #5b3d2e;
+  --gold: #b88a35;
+  --gold-light: #e8c675;
+  --gold-ink: #80570f;
+  --sandal: #e9d5b0;
+  --cream: #f8efdc;
+  --ivory: #fffaf0;
+  --display: Kurale, Manjari, Georgia, serif;
+  --body: Manjari, 'Noto Sans Malayalam', sans-serif;
+  /* Kasavu: the woven gold border of a Kerala mundu. */
+  --kasavu: linear-gradient(#8f6420, #8f6420) 0 0 / 100% 2px no-repeat,
+    linear-gradient(#8f6420, #8f6420) 0 100% / 100% 2px no-repeat,
+    repeating-linear-gradient(90deg, #d9b05a 0 3px, #c4953c 3px 6px);
+  /* Fine woven texture for cream grounds. */
+  --weave: repeating-linear-gradient(0deg, rgb(107 60 20 / 3.500%) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgb(107 60 20 / 3.500%) 0 1px, transparent 1px 4px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--weave) var(--cream); color: var(--brown); font: 400 1.125rem/1.65 var(--body); }
+h1, h2, h3 { margin: 0 0 .5em; font-family: var(--display); font-weight: 400; line-height: 1.15; color: var(--maroon); text-wrap: balance; }
+h1 { font-size: clamp(2.300rem, 5.500vw, 4.200rem); }
+h2 { font-size: clamp(1.800rem, 3.400vw, 2.700rem); }
+h3 { font-size: 1.400rem; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+dl, dd, figure { margin: 0; }
+address { font-style: normal; }
+img { display: block; width: 100%; object-fit: cover; }
+a { color: var(--maroon); text-underline-offset: .2em; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+main:focus { outline: none; }
+
+.container { width: min(1180px, 100% - 2.500rem); margin-inline: auto; }
+.section { padding-block: clamp(3.500rem, 8vw, 6.500rem); }
+.section-sandal { background: var(--weave) var(--sandal); }
+.section-dark { background-color: var(--maroon-deep); color: #f3e2c4; }
+.section-dark :is(h2, h3) { color: var(--gold-light); }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.meta { margin-bottom: .4em; color: var(--gold-ink); font-weight: 700; font-size: 1rem; }
+.section-sandal .meta { color: #6b4708; }
+
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 30; padding: .6rem 1rem; background: var(--ivory); }
+.skip-link:focus { top: 1rem; }
+
+.page { animation: page-in .5s ease-out; }
+@keyframes page-in { from { opacity: 0; } }
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease-out, transform .7s ease-out; }
+.reveal.seen { opacity: 1; transform: none; }
+
+@media (max-width: 820px) { .split { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* Malayalam script is wider and taller than Latin, so headings are bolder and a little smaller. */
+html[lang='ml'] body { line-height: 1.75; }
+html[lang='ml'] :is(h1, h2, h3) { font-weight: 700; line-height: 1.35; }
+html[lang='ml'] h1 { font-size: clamp(1.9rem, 4.6vw, 3.5rem); }
+html[lang='ml'] h2 { font-size: clamp(1.5rem, 2.8vw, 2.2rem); }
+html[lang='ml'] h3 { font-size: 1.25rem; }
+html[lang='ml'] .logo-text strong { font-size: 1.2rem; font-weight: 700; }
+html[lang='ml'] .nav a { font-size: 1rem; }
