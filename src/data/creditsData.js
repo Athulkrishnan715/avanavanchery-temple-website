@@ -1,4 +1,5 @@
-// Sources and licences of every photograph. Keep an entry for each image you use: most licences require it.
+// Sources and licences of the Wikimedia Commons photographs. A record only: the site does not show it.
+// Their licences require visible credit, so replace these photographs or show this list before publishing.
 export const credits = [
   {
     image: "temple",
@@ -7,14 +8,6 @@ export const credits = [
     licence: "CC BY-SA 3.0",
     licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     source: "https://commons.wikimedia.org/wiki/File:Avanavancherry_Temple.jpg"
-  },
-  {
-    image: "deity-umamaheswara",
-    title: "Chandrashekhara murti",
-    author: "E. A. Rodrigues",
-    licence: "Public domain",
-    licenceUrl: "",
-    source: "https://commons.wikimedia.org/wiki/File:Chandrashekhara_murti.JPG"
   },
   {
     image: "deity-naga",
@@ -31,14 +24,6 @@ export const credits = [
     licence: "CC BY-SA 3.0",
     licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     source: "https://commons.wikimedia.org/wiki/File:Kerala_Temple_Mural_Replica.jpg"
-  },
-  {
-    image: "deity-shiva",
-    title: "010062022 Ayyappankavu temple, Panjal Kerala 067",
-    author: "Ms Sarah Welch",
-    licence: "CC0",
-    licenceUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    source: "https://commons.wikimedia.org/wiki/File:010062022_Ayyappankavu_temple,_Panjal_Kerala_067.jpg"
   },
   {
     image: "deity-ganapathi",
@@ -87,21 +72,5 @@ export const credits = [
     licence: "CC BY-SA 3.0",
     licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     source: "https://commons.wikimedia.org/wiki/File:Thrissur_Pooram_2011_DSCN2948.JPG"
-  },
-  {
-    image: "vishukkani",
-    title: "Vishu kani, Calicut",
-    author: "Aroonkalandy",
-    licence: "CC BY-SA 4.0",
-    licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
-    source: "https://commons.wikimedia.org/wiki/File:Vishu_kani,_Calicut.jpg"
-  },
-  {
-    image: "kathakali",
-    title: "Gopiasan-and-harinarayanan (4506992629)",
-    author: "Paul Varuni",
-    licence: "CC BY 2.0",
-    licenceUrl: "https://creativecommons.org/licenses/by/2.0",
-    source: "https://commons.wikimedia.org/wiki/File:Gopiasan-and-harinarayanan_(4506992629).jpg"
   },
 ];

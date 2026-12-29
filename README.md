@@ -25,7 +25,7 @@ The temple’s name, location, history, deities and main festivals come from its
 | `festivalsData.js` | Annual festivals and dated events |
 | `galleryData.js` | Gallery photographs and captions |
 | `navigationData.js` | Menu and home page links |
-| `creditsData.js` | Photo sources and licences |
+| `creditsData.js` | Photo sources and licences, kept as a record and not shown on the site |
 | `uiText.js` | Page headings, buttons and labels |
 
 Events hide themselves once their date has passed, so add new dates each year.
@@ -42,7 +42,7 @@ Plain text without a pair appears unchanged in both languages.
 
 ## Photographs
 
-Images are in `src/assets/images` and are used by file name, without `.jpg`. Those starting with `gallery-` or `festival-` were supplied by the temple. The rest come from Wikimedia Commons and show real temples, so replace them with your own where you can. Most licences require credit: keep the Photo credits page in step with the images you use.
+Images are in `src/assets/images` and are used by file name, without `.jpg`. Those starting with `gallery-` or `festival-`, and `deity-indilayappan` and `deity-lord-shiva`, were supplied by the temple. The rest come from Wikimedia Commons and show real temples, so replace them with your own where you can. The licences of the Commons photographs require visible credit, and the site no longer shows any: replace them, or show the list in `creditsData.js`, before publishing.
 
 ## Hosting
 

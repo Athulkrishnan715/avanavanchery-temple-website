@@ -12,7 +12,7 @@ export default function Festivals() {
   const ui = t(uiText);
   return (
     <>
-      <PageBanner title={ui.festivalsTitle} photo="festival-gopuram" position="50% 22%">
+      <PageBanner title={ui.festivalsTitle} photo="festival-elephants" position="50% 42%">
         {ui.festivalsIntro}
       </PageBanner>
 

@@ -30,7 +30,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--weave) var(--cream); color: var(--brown); font: 400 1.125rem/1.65 var(--body); }
+body { overflow-wrap: break-word; margin: 0; background: var(--weave) var(--cream); color: var(--brown); font: 400 1.125rem/1.65 var(--body); }
 h1, h2, h3 { margin: 0 0 .5em; font-family: var(--display); font-weight: 400; line-height: 1.15; color: var(--maroon); text-wrap: balance; }
 h1 { font-size: clamp(2.300rem, 5.500vw, 4.200rem); }
 h2 { font-size: clamp(1.800rem, 3.400vw, 2.700rem); }

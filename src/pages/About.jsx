@@ -11,7 +11,7 @@ export default function About() {
   const ui = t(uiText);
   return (
     <>
-      <PageBanner title={ui.aboutTitle} photo="temple" position="50% 65%">
+      <PageBanner title={ui.aboutTitle} photo="festival-gopuram" position="50% 22%">
         {ui.aboutIntro}
       </PageBanner>
 
@@ -60,7 +60,7 @@ export default function About() {
             {ui.architectureIntro}
           </SectionHeading>
           <div className="architecture">
-            <img className="gold-frame" src={image('temple')} alt={ui.architectureAlt} loading="lazy" />
+            <img className="gold-frame" src={image('gallery-courtyard')} alt={ui.architectureAlt} loading="lazy" />
             <Reveal as="dl">
               {t(architecture).map((a) => (
                 <div key={a.name}><dt>{a.name}</dt><dd>{a.text}</dd></div>

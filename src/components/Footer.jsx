@@ -44,7 +44,6 @@ export default function Footer() {
       </div>
       <div className="container footer-base">
         <span>© {new Date().getFullYear()} {t(temple.name)}</span>
-        <Link to="/credits">{ui.photoCredits}</Link>
       </div>
     </footer>
   );

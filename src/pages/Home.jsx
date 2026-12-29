@@ -21,7 +21,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <img className="hero-photo" src={image('temple')} alt="" fetchPriority="high" />
+        <img className="hero-photo" src={image('festival-gopuram')} alt="" fetchPriority="high" />
         <div className="container hero-content">
           <p className="hero-ml" lang="ml">{temple.invocation}</p>
           <h1>{t(temple.name)}</h1>

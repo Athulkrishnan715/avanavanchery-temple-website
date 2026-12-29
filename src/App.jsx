@@ -9,7 +9,6 @@ import Poojas from './pages/Poojas.jsx';
 import Festivals from './pages/Festivals.jsx';
 import Gallery from './pages/Gallery.jsx';
 import Contact from './pages/Contact.jsx';
-import Credits from './pages/Credits.jsx';
 import NotFound from './pages/NotFound.jsx';
 import { navLinks } from './data/navigationData.js';
 import { temple } from './data/templeData.js';
@@ -46,7 +45,6 @@ export default function App() {
           <Route path="/festivals" element={<Festivals />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/credits" element={<Credits />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

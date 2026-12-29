@@ -16,7 +16,7 @@ export default function Gallery() {
 
   return (
     <>
-      <PageBanner title={ui.gallery} photo="gallery-temple">
+      <PageBanner title={ui.gallery} photo="festival-gopuram" position="50% 22%">
         {ui.galleryIntro}
       </PageBanner>
       <section className="section">

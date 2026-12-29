@@ -53,10 +53,10 @@
 .nilavilakku { width: 150px; }
 
 /* Banner on inner pages */
-.page-banner { position: relative; display: grid; align-items: end; min-height: clamp(320px, 48vh, 470px); color: #f7e8cc; isolation: isolate; border-bottom: 8px solid; border-image: repeating-linear-gradient(90deg, #d9b05a 0 3px, #b3832f 3px 6px) 8; }
+.page-banner { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: clamp(350px, 50vh, 490px); color: #f7e8cc; isolation: isolate; }
 .page-banner img { position: absolute; inset: 0; height: 100%; z-index: -2; }
 .page-banner::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(44 8 12 / 55%), transparent 60%), linear-gradient(180deg, rgb(44 8 12 / 10%), rgb(50 8 14 / 72%) 55%, rgb(50 8 14 / 92%)); }
-.page-banner .container { text-shadow: 0 1px 3px rgb(30 4 8 / 90%), 0 0 14px rgb(30 4 8 / 80%); padding-block: 5rem 2.200rem; }
+.page-banner .container { text-shadow: 0 1px 3px rgb(30 4 8 / 90%), 0 0 14px rgb(30 4 8 / 80%); padding-block: 5rem 1.6rem; }
 .page-banner h1 { color: var(--gold-light); margin-bottom: .25em; }
 .page-banner p { max-width: 38rem; font-size: 1.200rem; margin: 0; }
 
@@ -133,3 +133,11 @@
   .lang-switch { padding-inline: .55rem; font-size: .9rem; }
   .lang-switch svg { display: none; }
 }
+
+/* Small phones: the logo gives way so the language and menu buttons always stay on screen. */
+.navbar .logo { min-width: 0; }
+.navbar .logo-text { min-width: 0; overflow: hidden; }
+.nav-toggle { flex: none; }
+@media (max-width: 560px) { .lang-switch { min-height: 44px; } }
+@media (max-width: 400px) { .navbar .logo { gap: .4rem; } .navbar .logo-mark { width: 32px; height: 32px; } .navbar .logo-text span { font-size: .75rem; } }
+@media (max-width: 350px) { .navbar .logo-mark { display: none; } }

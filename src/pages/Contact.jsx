@@ -10,7 +10,7 @@ export default function Contact() {
   const ui = t(uiText);
   return (
     <>
-      <PageBanner title={ui.contactTitle} photo="temple" position="50% 65%">
+      <PageBanner title={ui.contactTitle} photo="festival-gopuram" position="50% 22%">
         {ui.contactIntro}
       </PageBanner>
 

@@ -22,14 +22,14 @@ export const introduction = {
   title: { en: 'An ancient home of Shiva in Attingal', ml: 'ആറ്റിങ്ങലിലെ പുരാതന ശിവസന്നിധി' },
   paragraphs: [
     { en: 'Avanavanchery Sri Indilayappan Temple is a popular Hindu temple in Attingal, in the Thiruvananthapuram district of Kerala. It is dedicated to Lord Indilayappan and is counted among the oldest temples in the state.', ml: 'തിരുവനന്തപുരം ജില്ലയിലെ ആറ്റിങ്ങലിലുള്ള പ്രശസ്തമായ ഹിന്ദു ക്ഷേത്രമാണ് അവനവഞ്ചേരി ശ്രീ ഇണ്ടിളയപ്പൻ ക്ഷേത്രം. ഇണ്ടിളയപ്പന് സമർപ്പിച്ചിരിക്കുന്ന ഈ ക്ഷേത്രം സംസ്ഥാനത്തെ ഏറ്റവും പഴക്കമുള്ള ക്ഷേത്രങ്ങളിലൊന്നായി കരുതപ്പെടുന്നു.' },
-    { en: 'The primary deity is Lord Shiva, with Umamaheswara. Unni Ganapathy, Sree Dharmasastha and the Naga Devatas are also worshipped here, and Mallan Thamburan has a separate sanctuary.', ml: 'പരമശിവനും ഉമാമഹേശ്വരനുമാണ് പ്രധാന പ്രതിഷ്ഠ. ഉണ്ണിഗണപതി, ശ്രീധർമശാസ്താവ്, നാഗദേവതകൾ എന്നിവരെയും ഇവിടെ ആരാധിക്കുന്നു. മല്ലൻ തമ്പുരാന് പ്രത്യേക സന്നിധിയുണ്ട്.' },
+    { en: 'The primary deity is Lord Shiva. Unni Ganapathy, Sree Dharmasastha and the Naga Devatas are also worshipped here, and Mallan Thamburan has a separate sanctuary.', ml: 'പരമശിവനാണ് പ്രധാന പ്രതിഷ്ഠ. ഉണ്ണിഗണപതി, ശ്രീധർമശാസ്താവ്, നാഗദേവതകൾ എന്നിവരെയും ഇവിടെ ആരാധിക്കുന്നു. മല്ലൻ തമ്പുരാന് പ്രത്യേക സന്നിധിയുണ്ട്.' },
   ],
 };
 
 export const highlights = [
   { icon: 'history', title: { en: '13th century', ml: '13-ാം നൂറ്റാണ്ട്' }, text: { en: 'The temple is recorded as completed in the 13th century.', ml: 'പതിമൂന്നാം നൂറ്റാണ്ടിൽ ക്ഷേത്രനിർമാണം പൂർത്തിയായതായി രേഖപ്പെടുത്തിയിരിക്കുന്നു.' } },
   { icon: 'landmark', title: { en: 'Travancore Royal style', ml: 'തിരുവിതാംകൂർ രാജകീയ ശൈലി' }, text: { en: 'Long tiled roofs around an open courtyard, with the flagstaff at its heart.', ml: 'തുറന്ന തിരുമുറ്റത്തിനു ചുറ്റും നീണ്ട ഓടുമേൽക്കൂരകൾ, മധ്യത്തിൽ കൊടിമരം.' } },
-  { icon: 'flame', title: { en: 'Shiva and Umamaheswara', ml: 'ശിവനും ഉമാമഹേശ്വരനും' }, text: { en: 'Lord Indilayappan is worshipped for health, courage and better prospects.', ml: 'ആരോഗ്യത്തിനും ധൈര്യത്തിനും ജീവിതാഭിവൃദ്ധിക്കുമായി ഇണ്ടിളയപ്പനെ ആരാധിക്കുന്നു.' } },
+  { icon: 'flame', title: { en: 'Lord Shiva', ml: 'പരമശിവൻ' }, text: { en: 'Lord Indilayappan is worshipped for health, courage and better prospects.', ml: 'ആരോഗ്യത്തിനും ധൈര്യത്തിനും ജീവിതാഭിവൃദ്ധിക്കുമായി ഇണ്ടിളയപ്പനെ ആരാധിക്കുന്നു.' } },
   { icon: 'trees', title: { en: 'Mallan Thamburan', ml: 'മല്ലൻ തമ്പുരാൻ' }, text: { en: 'A separate sanctuary is dedicated to Mallan Thamburan.', ml: 'മല്ലൻ തമ്പുരാനായി പ്രത്യേക സന്നിധിയുണ്ട്.' } },
 ];
 
@@ -60,7 +60,7 @@ export const dailySchedule = [
 ];
 
 export const glance = [
-  { label: { en: 'Main deity', ml: 'പ്രധാന പ്രതിഷ്ഠ' }, value: { en: 'Lord Shiva and Umamaheswara', ml: 'പരമശിവനും ഉമാമഹേശ്വരനും' } },
+  { label: { en: 'Main deity', ml: 'പ്രധാന പ്രതിഷ്ഠ' }, value: { en: 'Lord Shiva', ml: 'പരമശിവൻ' } },
   { label: { en: 'Sub-deities', ml: 'ഉപദേവതകൾ' }, value: { en: 'Unni Ganapathy, Sree Dharmasastha, Naga Devatas', ml: 'ഉണ്ണിഗണപതി, ശ്രീധർമശാസ്താവ്, നാഗദേവതകൾ' } },
   { label: { en: 'Separate sanctuary', ml: 'പ്രത്യേക സന്നിധി' }, value: { en: 'Mallan Thamburan', ml: 'മല്ലൻ തമ്പുരാൻ' } },
   { label: { en: 'Completed', ml: 'നിർമാണം പൂർത്തിയായത്' }, value: { en: '13th century', ml: '13-ാം നൂറ്റാണ്ട്' } },
