@@ -42,7 +42,7 @@ Plain text without a pair appears unchanged in both languages.
 
 ## Photographs
 
-Images are in `src/assets/images` and are used by file name, without `.jpg`. Those starting with `gallery-`, and `festival-gopuram`, were supplied by the temple. The rest come from Wikimedia Commons and show real temples, so replace them with your own where you can. Most licences require credit: keep the Photo credits page in step with the images you use.
+Images are in `src/assets/images` and are used by file name, without `.jpg`. Those starting with `gallery-` or `festival-` were supplied by the temple. The rest come from Wikimedia Commons and show real temples, so replace them with your own where you can. Most licences require credit: keep the Photo credits page in step with the images you use.
 
 ## Hosting
 
