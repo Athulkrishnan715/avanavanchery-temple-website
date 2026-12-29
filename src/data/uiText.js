@@ -28,7 +28,7 @@ export const uiText = {
   muralAlt: { en: 'Kerala mural painting in ochre red, yellow and green', ml: 'ചുവപ്പും മഞ്ഞയും പച്ചയും നിറത്തിലുള്ള കേരളീയ ചുമർചിത്രം' },
   architecture: { en: 'Architecture', ml: 'വാസ്തുവിദ്യ' },
   architectureIntro: { en: 'The temple is in the Travancore Royal style. These are the parts of a traditional Kerala temple.', ml: 'തിരുവിതാംകൂർ രാജകീയ ശൈലിയിലുള്ളതാണ് ക്ഷേത്രം. കേരളീയ ക്ഷേത്രത്തിന്റെ പ്രധാന ഭാഗങ്ങൾ ഇവയാണ്.' },
-  architectureAlt: { en: 'Courtyard with the base of the golden flagstaff and tiled halls', ml: 'സ്വർണക്കൊടിമരത്തിന്റെ ചുവടും ഓടുമേഞ്ഞ കെട്ടിടങ്ങളുമുള്ള ക്ഷേത്രമുറ്റം' },
+  architectureAlt: { en: 'Aerial view of the gopuram, flagstaff and conical sreekovil roof at dusk', ml: 'ഗോപുരവും കൊടിമരവും ശ്രീകോവിലും ചേർന്ന സന്ധ്യയിലെ ആകാശക്കാഴ്ച' },
   customs: { en: 'Traditions and customs', ml: 'ആചാരാനുഷ്ഠാനങ്ങൾ' },
   customsIntro: { en: 'A few things to know before you step inside.', ml: 'ക്ഷേത്രത്തിൽ പ്രവേശിക്കും മുമ്പ് അറിയേണ്ട ചില കാര്യങ്ങൾ.' },
   administration: { en: 'Temple administration', ml: 'ക്ഷേത്രഭരണം' },

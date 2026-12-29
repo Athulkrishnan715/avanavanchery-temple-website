@@ -60,7 +60,7 @@ export default function About() {
             {ui.architectureIntro}
           </SectionHeading>
           <div className="architecture">
-            <img className="gold-frame" src={image('gallery-courtyard')} alt={ui.architectureAlt} loading="lazy" />
+            <img className="gold-frame" src={image('gallery-temple-01')} alt={ui.architectureAlt} loading="lazy" />
             <Reveal as="dl">
               {t(architecture).map((a) => (
                 <div key={a.name}><dt>{a.name}</dt><dd>{a.text}</dd></div>
