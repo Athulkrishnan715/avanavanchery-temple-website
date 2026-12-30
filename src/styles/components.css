@@ -141,3 +141,4 @@
 @media (max-width: 560px) { .lang-switch { min-height: 44px; } }
 @media (max-width: 400px) { .navbar .logo { gap: .4rem; } .navbar .logo-mark { width: 32px; height: 32px; } .navbar .logo-text span { font-size: .75rem; } }
 @media (max-width: 350px) { .navbar .logo-mark { display: none; } }
+.footer-email { font-size: .92em; }

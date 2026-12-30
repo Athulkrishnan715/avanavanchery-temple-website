@@ -15,7 +15,7 @@ npm run preview  # check the production build locally
 
 ## Before you publish
 
-The temple’s name, location, history, deities and main festivals come from its Wikipedia article, and the pooja rates from the temple’s list. Still sample content: phone number, email, opening hours, daily schedule, announcements, customs, administration and event dates. Replace them in `src/data/`:
+The temple’s name, location, history, deities and main festivals come from its Wikipedia article, and the pooja rates from the temple’s list. Still sample content: opening hours, daily schedule, announcements, customs, administration and event dates. Replace them in `src/data/`:
 
 | File | Holds |
 | --- | --- |

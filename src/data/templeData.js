@@ -1,4 +1,4 @@
-// Core temple information. The phone number, email, hours, schedule and announcements are still samples.
+// Core temple information. The hours, schedule and announcements are still samples.
 export const temple = {
   name: { en: 'Avanavanchery Sri Indilayappan Temple', ml: 'അവനവഞ്ചേരി ശ്രീ ഇണ്ടിളയപ്പൻ ക്ഷേത്രം' },
   shortName: { en: 'Avanavanchery', ml: 'അവനവഞ്ചേരി' },
@@ -9,9 +9,9 @@ export const temple = {
   welcome: { en: 'The abode of Lord Indilayappan', ml: 'ഇണ്ടിളയപ്പന്റെ തിരുസന്നിധി' },
   heroText:
     { en: 'One of the oldest temples in Kerala, where devotees pray to Lord Indilayappan for good health, courage and better prospects in life.', ml: 'കേരളത്തിലെ ഏറ്റവും പഴക്കമുള്ള ക്ഷേത്രങ്ങളിലൊന്ന്. നല്ല ആരോഗ്യത്തിനും ധൈര്യത്തിനും ജീവിതാഭിവൃദ്ധിക്കുമായി ഭക്തർ ഇണ്ടിളയപ്പനെ ആരാധിക്കുന്നു.' },
-  phone: '+91 00000 00000',
-  phoneHref: 'tel:+910000000000',
-  email: 'office@indilayappantemple.example',
+  phone: '+91 83048 43698',
+  phoneHref: 'tel:+918304843698',
+  email: 'sreeindilayappantemple@gmail.com',
   address: [{ en: 'Sri Indilayappan Temple', ml: 'ശ്രീ ഇണ്ടിളയപ്പൻ ക്ഷേത്രം' }, { en: 'Indilayappan Temple Road, Avanavanchery', ml: 'ഇണ്ടിളയപ്പൻ ക്ഷേത്രം റോഡ്, അവനവഞ്ചേരി' }, { en: 'Attingal, Thiruvananthapuram, Kerala', ml: 'ആറ്റിങ്ങൽ, തിരുവനന്തപുരം, കേരളം' }],
   coordinates: '8°41′35.9″N 76°50′03.5″E',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=8.693306,76.834306',

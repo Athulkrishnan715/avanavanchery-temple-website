@@ -39,7 +39,7 @@ export default function Footer() {
           <h2>{ui.reachUs}</h2>
           <p><MapPin size={18} aria-hidden="true" /> {t(temple.place)}</p>
           <p><Phone size={18} aria-hidden="true" /> <a href={temple.phoneHref}>{temple.phone}</a></p>
-          <p><Mail size={18} aria-hidden="true" /> <a href={`mailto:${temple.email}`}>{temple.email}</a></p>
+          <p><Mail size={18} aria-hidden="true" /> <a className="footer-email" href={`mailto:${temple.email}`}>{temple.email.split('@')[0]}<wbr />@{temple.email.split('@')[1]}</a></p>
         </address>
       </div>
       <div className="container footer-base">
